@@ -7,5 +7,5 @@ Texts are in hungarian (without accented characters (e.g. á, é, etc)), use a t
 
 ## Controls
 - `b`: flag
-- `enter`: reveal field
+- `enter`: reveal tile
 - `arrows`: move
